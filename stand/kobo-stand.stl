@@ -1,0 +1,198 @@
+solid kobo_stand
+  facet normal 0.000000 -1.000000 0.000000
+    outer loop
+      vertex 0.0000 0.0000 0.0000
+      vertex 78.0000 0.0000 0.0000
+      vertex 78.0000 0.0000 12.0000
+    endloop
+  endfacet
+  facet normal -0.000000 1.000000 -0.000000
+    outer loop
+      vertex 0.0000 160.0000 0.0000
+      vertex 78.0000 160.0000 12.0000
+      vertex 78.0000 160.0000 0.0000
+    endloop
+  endfacet
+  facet normal 0.000000 -1.000000 0.000000
+    outer loop
+      vertex 78.0000 0.0000 12.0000
+      vertex 63.4600 0.0000 21.0762
+      vertex 65.8542 0.0000 14.4984
+    endloop
+  endfacet
+  facet normal -0.000000 1.000000 -0.000000
+    outer loop
+      vertex 78.0000 160.0000 12.0000
+      vertex 65.8542 160.0000 14.4984
+      vertex 63.4600 160.0000 21.0762
+    endloop
+  endfacet
+  facet normal -0.000000 -1.000000 0.000000
+    outer loop
+      vertex 78.0000 0.0000 12.0000
+      vertex 65.8542 0.0000 14.4984
+      vertex 48.0000 0.0000 8.0000
+    endloop
+  endfacet
+  facet normal 0.000000 1.000000 -0.000000
+    outer loop
+      vertex 78.0000 160.0000 12.0000
+      vertex 48.0000 160.0000 8.0000
+      vertex 65.8542 160.0000 14.4984
+    endloop
+  endfacet
+  facet normal 0.000000 -1.000000 0.000000
+    outer loop
+      vertex 0.0000 0.0000 0.0000
+      vertex 78.0000 0.0000 12.0000
+      vertex 48.0000 0.0000 8.0000
+    endloop
+  endfacet
+  facet normal -0.000000 1.000000 -0.000000
+    outer loop
+      vertex 0.0000 160.0000 0.0000
+      vertex 48.0000 160.0000 8.0000
+      vertex 78.0000 160.0000 12.0000
+    endloop
+  endfacet
+  facet normal 0.000000 -1.000000 0.000000
+    outer loop
+      vertex 0.0000 0.0000 100.0000
+      vertex 0.0000 0.0000 0.0000
+      vertex 48.0000 0.0000 8.0000
+    endloop
+  endfacet
+  facet normal -0.000000 1.000000 -0.000000
+    outer loop
+      vertex 0.0000 160.0000 100.0000
+      vertex 48.0000 160.0000 8.0000
+      vertex 0.0000 160.0000 0.0000
+    endloop
+  endfacet
+  facet normal 0.000000 -1.000000 0.000000
+    outer loop
+      vertex 48.0000 0.0000 8.0000
+      vertex 14.5147 0.0000 100.0000
+      vertex 0.0000 0.0000 100.0000
+    endloop
+  endfacet
+  facet normal -0.000000 1.000000 -0.000000
+    outer loop
+      vertex 48.0000 160.0000 8.0000
+      vertex 0.0000 160.0000 100.0000
+      vertex 14.5147 160.0000 100.0000
+    endloop
+  endfacet
+  facet normal -0.000000 -0.000000 -1.000000
+    outer loop
+      vertex 0.0000 0.0000 0.0000
+      vertex 78.0000 160.0000 0.0000
+      vertex 78.0000 0.0000 0.0000
+    endloop
+  endfacet
+  facet normal -0.000000 -0.000000 -1.000000
+    outer loop
+      vertex 0.0000 0.0000 0.0000
+      vertex 0.0000 160.0000 0.0000
+      vertex 78.0000 160.0000 0.0000
+    endloop
+  endfacet
+  facet normal 1.000000 -0.000000 -0.000000
+    outer loop
+      vertex 78.0000 0.0000 0.0000
+      vertex 78.0000 160.0000 12.0000
+      vertex 78.0000 0.0000 12.0000
+    endloop
+  endfacet
+  facet normal 1.000000 -0.000000 -0.000000
+    outer loop
+      vertex 78.0000 0.0000 0.0000
+      vertex 78.0000 160.0000 0.0000
+      vertex 78.0000 160.0000 12.0000
+    endloop
+  endfacet
+  facet normal 0.529527 -0.000000 0.848293
+    outer loop
+      vertex 78.0000 0.0000 12.0000
+      vertex 63.4600 160.0000 21.0762
+      vertex 63.4600 0.0000 21.0762
+    endloop
+  endfacet
+  facet normal 0.529527 -0.000000 0.848293
+    outer loop
+      vertex 78.0000 0.0000 12.0000
+      vertex 78.0000 160.0000 12.0000
+      vertex 63.4600 160.0000 21.0762
+    endloop
+  endfacet
+  facet normal 0.939693 0.000000 0.342020
+    outer loop
+      vertex 63.4600 0.0000 21.0762
+      vertex 65.8542 0.0000 14.4984
+      vertex 65.8542 160.0000 14.4984
+    endloop
+  endfacet
+  facet normal 0.939693 -0.000000 0.342020
+    outer loop
+      vertex 63.4600 0.0000 21.0762
+      vertex 65.8542 160.0000 14.4984
+      vertex 63.4600 160.0000 21.0762
+    endloop
+  endfacet
+  facet normal 0.342020 0.000000 -0.939693
+    outer loop
+      vertex 65.8542 0.0000 14.4984
+      vertex 48.0000 0.0000 8.0000
+      vertex 48.0000 160.0000 8.0000
+    endloop
+  endfacet
+  facet normal 0.342020 0.000000 -0.939693
+    outer loop
+      vertex 65.8542 0.0000 14.4984
+      vertex 48.0000 160.0000 8.0000
+      vertex 65.8542 160.0000 14.4984
+    endloop
+  endfacet
+  facet normal -0.939693 0.000000 -0.342020
+    outer loop
+      vertex 48.0000 0.0000 8.0000
+      vertex 14.5147 0.0000 100.0000
+      vertex 14.5147 160.0000 100.0000
+    endloop
+  endfacet
+  facet normal -0.939693 0.000000 -0.342020
+    outer loop
+      vertex 48.0000 0.0000 8.0000
+      vertex 14.5147 160.0000 100.0000
+      vertex 48.0000 160.0000 8.0000
+    endloop
+  endfacet
+  facet normal -0.000000 -0.000000 1.000000
+    outer loop
+      vertex 14.5147 0.0000 100.0000
+      vertex 0.0000 160.0000 100.0000
+      vertex 0.0000 0.0000 100.0000
+    endloop
+  endfacet
+  facet normal -0.000000 -0.000000 1.000000
+    outer loop
+      vertex 14.5147 0.0000 100.0000
+      vertex 14.5147 160.0000 100.0000
+      vertex 0.0000 160.0000 100.0000
+    endloop
+  endfacet
+  facet normal -1.000000 -0.000000 -0.000000
+    outer loop
+      vertex 0.0000 0.0000 100.0000
+      vertex 0.0000 160.0000 0.0000
+      vertex 0.0000 0.0000 0.0000
+    endloop
+  endfacet
+  facet normal -1.000000 0.000000 -0.000000
+    outer loop
+      vertex 0.0000 0.0000 100.0000
+      vertex 0.0000 160.0000 100.0000
+      vertex 0.0000 160.0000 0.0000
+    endloop
+  endfacet
+endsolid kobo_stand

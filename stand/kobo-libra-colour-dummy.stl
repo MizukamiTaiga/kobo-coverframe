@@ -1,0 +1,226 @@
+solid kobo_libra_colour_dummy
+ facet normal -0.000000e+00 0.000000e+00 1.000000e+00
+  outer loop
+   vertex 0.000000e+00 0.000000e+00 0.000000e+00
+   vertex 1.500000e+02 1.620000e+02 0.000000e+00
+   vertex 1.500000e+02 0.000000e+00 0.000000e+00
+  endloop
+ endfacet
+ facet normal -0.000000e+00 0.000000e+00 1.000000e+00
+  outer loop
+   vertex 0.000000e+00 0.000000e+00 0.000000e+00
+   vertex 0.000000e+00 1.620000e+02 0.000000e+00
+   vertex 1.500000e+02 1.620000e+02 0.000000e+00
+  endloop
+ endfacet
+ facet normal -1.000000e+00 0.000000e+00 0.000000e+00
+  outer loop
+   vertex 1.500000e+02 0.000000e+00 0.000000e+00
+   vertex 1.500000e+02 1.620000e+02 1.550000e+01
+   vertex 1.500000e+02 0.000000e+00 1.550000e+01
+  endloop
+ endfacet
+ facet normal -1.000000e+00 0.000000e+00 0.000000e+00
+  outer loop
+   vertex 1.500000e+02 0.000000e+00 0.000000e+00
+   vertex 1.500000e+02 1.620000e+02 0.000000e+00
+   vertex 1.500000e+02 1.620000e+02 1.550000e+01
+  endloop
+ endfacet
+ facet normal 8.333044e-03 0.000000e+00 -9.999653e-01
+  outer loop
+   vertex 1.500000e+02 0.000000e+00 1.550000e+01
+   vertex 1.380000e+02 1.620000e+02 1.540000e+01
+   vertex 1.380000e+02 0.000000e+00 1.540000e+01
+  endloop
+ endfacet
+ facet normal 8.333044e-03 0.000000e+00 -9.999653e-01
+  outer loop
+   vertex 1.500000e+02 0.000000e+00 1.550000e+01
+   vertex 1.500000e+02 1.620000e+02 1.550000e+01
+   vertex 1.380000e+02 1.620000e+02 1.540000e+01
+  endloop
+ endfacet
+ facet normal 3.747366e-02 0.000000e+00 -9.992976e-01
+  outer loop
+   vertex 1.380000e+02 0.000000e+00 1.540000e+01
+   vertex 1.220000e+02 1.620000e+02 1.480000e+01
+   vertex 1.220000e+02 0.000000e+00 1.480000e+01
+  endloop
+ endfacet
+ facet normal 3.747366e-02 0.000000e+00 -9.992976e-01
+  outer loop
+   vertex 1.380000e+02 0.000000e+00 1.540000e+01
+   vertex 1.380000e+02 1.620000e+02 1.540000e+01
+   vertex 1.220000e+02 1.620000e+02 1.480000e+01
+  endloop
+ endfacet
+ facet normal 3.180209e-02 0.000000e+00 -9.994942e-01
+  outer loop
+   vertex 1.220000e+02 0.000000e+00 1.480000e+01
+   vertex 1.000000e+02 1.620000e+02 1.410000e+01
+   vertex 1.000000e+02 0.000000e+00 1.410000e+01
+  endloop
+ endfacet
+ facet normal 3.180209e-02 0.000000e+00 -9.994942e-01
+  outer loop
+   vertex 1.220000e+02 0.000000e+00 1.480000e+01
+   vertex 1.220000e+02 1.620000e+02 1.480000e+01
+   vertex 1.000000e+02 1.620000e+02 1.410000e+01
+  endloop
+ endfacet
+ facet normal 1.666435e-02 0.000000e+00 -9.998611e-01
+  outer loop
+   vertex 1.000000e+02 0.000000e+00 1.410000e+01
+   vertex 7.000000e+01 1.620000e+02 1.360000e+01
+   vertex 7.000000e+01 0.000000e+00 1.360000e+01
+  endloop
+ endfacet
+ facet normal 1.666435e-02 0.000000e+00 -9.998611e-01
+  outer loop
+   vertex 1.000000e+02 0.000000e+00 1.410000e+01
+   vertex 1.000000e+02 1.620000e+02 1.410000e+01
+   vertex 7.000000e+01 1.620000e+02 1.360000e+01
+  endloop
+ endfacet
+ facet normal 2.499992e-03 0.000000e+00 -9.999969e-01
+  outer loop
+   vertex 7.000000e+01 0.000000e+00 1.360000e+01
+   vertex 3.000000e+01 1.620000e+02 1.350000e+01
+   vertex 3.000000e+01 0.000000e+00 1.350000e+01
+  endloop
+ endfacet
+ facet normal 2.499992e-03 0.000000e+00 -9.999969e-01
+  outer loop
+   vertex 7.000000e+01 0.000000e+00 1.360000e+01
+   vertex 7.000000e+01 1.620000e+02 1.360000e+01
+   vertex 3.000000e+01 1.620000e+02 1.350000e+01
+  endloop
+ endfacet
+ facet normal -0.000000e+00 0.000000e+00 -1.000000e+00
+  outer loop
+   vertex 3.000000e+01 0.000000e+00 1.350000e+01
+   vertex 0.000000e+00 1.620000e+02 1.350000e+01
+   vertex 0.000000e+00 0.000000e+00 1.350000e+01
+  endloop
+ endfacet
+ facet normal -0.000000e+00 0.000000e+00 -1.000000e+00
+  outer loop
+   vertex 3.000000e+01 0.000000e+00 1.350000e+01
+   vertex 3.000000e+01 1.620000e+02 1.350000e+01
+   vertex 0.000000e+00 1.620000e+02 1.350000e+01
+  endloop
+ endfacet
+ facet normal 1.000000e+00 0.000000e+00 0.000000e+00
+  outer loop
+   vertex 0.000000e+00 0.000000e+00 1.350000e+01
+   vertex 0.000000e+00 1.620000e+02 0.000000e+00
+   vertex 0.000000e+00 0.000000e+00 0.000000e+00
+  endloop
+ endfacet
+ facet normal 1.000000e+00 0.000000e+00 0.000000e+00
+  outer loop
+   vertex 0.000000e+00 0.000000e+00 1.350000e+01
+   vertex 0.000000e+00 1.620000e+02 1.350000e+01
+   vertex 0.000000e+00 1.620000e+02 0.000000e+00
+  endloop
+ endfacet
+ facet normal 0.000000e+00 -1.000000e+00 0.000000e+00
+  outer loop
+   vertex 0.000000e+00 0.000000e+00 1.350000e+01
+   vertex 0.000000e+00 0.000000e+00 0.000000e+00
+   vertex 1.500000e+02 0.000000e+00 0.000000e+00
+  endloop
+ endfacet
+ facet normal 0.000000e+00 1.000000e+00 0.000000e+00
+  outer loop
+   vertex 0.000000e+00 1.620000e+02 1.350000e+01
+   vertex 1.500000e+02 1.620000e+02 0.000000e+00
+   vertex 0.000000e+00 1.620000e+02 0.000000e+00
+  endloop
+ endfacet
+ facet normal 0.000000e+00 -1.000000e+00 0.000000e+00
+  outer loop
+   vertex 1.500000e+02 0.000000e+00 0.000000e+00
+   vertex 1.500000e+02 0.000000e+00 1.550000e+01
+   vertex 1.380000e+02 0.000000e+00 1.540000e+01
+  endloop
+ endfacet
+ facet normal 0.000000e+00 1.000000e+00 0.000000e+00
+  outer loop
+   vertex 1.500000e+02 1.620000e+02 0.000000e+00
+   vertex 1.380000e+02 1.620000e+02 1.540000e+01
+   vertex 1.500000e+02 1.620000e+02 1.550000e+01
+  endloop
+ endfacet
+ facet normal 0.000000e+00 -1.000000e+00 0.000000e+00
+  outer loop
+   vertex 1.500000e+02 0.000000e+00 0.000000e+00
+   vertex 1.380000e+02 0.000000e+00 1.540000e+01
+   vertex 1.220000e+02 0.000000e+00 1.480000e+01
+  endloop
+ endfacet
+ facet normal 0.000000e+00 1.000000e+00 0.000000e+00
+  outer loop
+   vertex 1.500000e+02 1.620000e+02 0.000000e+00
+   vertex 1.220000e+02 1.620000e+02 1.480000e+01
+   vertex 1.380000e+02 1.620000e+02 1.540000e+01
+  endloop
+ endfacet
+ facet normal 0.000000e+00 -1.000000e+00 0.000000e+00
+  outer loop
+   vertex 1.500000e+02 0.000000e+00 0.000000e+00
+   vertex 1.220000e+02 0.000000e+00 1.480000e+01
+   vertex 1.000000e+02 0.000000e+00 1.410000e+01
+  endloop
+ endfacet
+ facet normal 0.000000e+00 1.000000e+00 0.000000e+00
+  outer loop
+   vertex 1.500000e+02 1.620000e+02 0.000000e+00
+   vertex 1.000000e+02 1.620000e+02 1.410000e+01
+   vertex 1.220000e+02 1.620000e+02 1.480000e+01
+  endloop
+ endfacet
+ facet normal 0.000000e+00 -1.000000e+00 0.000000e+00
+  outer loop
+   vertex 1.500000e+02 0.000000e+00 0.000000e+00
+   vertex 1.000000e+02 0.000000e+00 1.410000e+01
+   vertex 7.000000e+01 0.000000e+00 1.360000e+01
+  endloop
+ endfacet
+ facet normal 0.000000e+00 1.000000e+00 0.000000e+00
+  outer loop
+   vertex 1.500000e+02 1.620000e+02 0.000000e+00
+   vertex 7.000000e+01 1.620000e+02 1.360000e+01
+   vertex 1.000000e+02 1.620000e+02 1.410000e+01
+  endloop
+ endfacet
+ facet normal 0.000000e+00 -1.000000e+00 0.000000e+00
+  outer loop
+   vertex 1.500000e+02 0.000000e+00 0.000000e+00
+   vertex 7.000000e+01 0.000000e+00 1.360000e+01
+   vertex 3.000000e+01 0.000000e+00 1.350000e+01
+  endloop
+ endfacet
+ facet normal 0.000000e+00 1.000000e+00 0.000000e+00
+  outer loop
+   vertex 1.500000e+02 1.620000e+02 0.000000e+00
+   vertex 3.000000e+01 1.620000e+02 1.350000e+01
+   vertex 7.000000e+01 1.620000e+02 1.360000e+01
+  endloop
+ endfacet
+ facet normal 0.000000e+00 -1.000000e+00 0.000000e+00
+  outer loop
+   vertex 1.500000e+02 0.000000e+00 0.000000e+00
+   vertex 3.000000e+01 0.000000e+00 1.350000e+01
+   vertex 0.000000e+00 0.000000e+00 1.350000e+01
+  endloop
+ endfacet
+ facet normal 0.000000e+00 1.000000e+00 0.000000e+00
+  outer loop
+   vertex 1.500000e+02 1.620000e+02 0.000000e+00
+   vertex 0.000000e+00 1.620000e+02 1.350000e+01
+   vertex 3.000000e+01 1.620000e+02 1.350000e+01
+  endloop
+ endfacet
+endsolid kobo_libra_colour_dummy
